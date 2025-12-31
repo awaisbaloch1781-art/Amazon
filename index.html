@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="index.css">
+    <title>Amazon</title>
+</head>
+<body>
+    <header>
+        <div class="header-top">
+            <!-- Logo -->
+            <a href="#" class="logo">
+                <i class="fab fa-amazon"></i> amazon
+            </a>
+            <!-- Location -->
+            <div class="location">
+                <i class="fas fa-map-marker-alt location-icon"></i>
+                <div class="location-text">
+                    Deliver to <strong>Pakistan</strong>
+                </div>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-container">
+                <select class="search-dropdown">
+                    <option>All</option>
+                    <option>Electronics</option>
+                    <option>Books</option>
+                    <option>Clothing</option>
+                </select>
+                <input type="text" class="search-input" placeholder="Search Amazon">
+                <button class="search-button">
+                    <i class="fas fa-search"></i>
+                </button>
+            </div>
+
+            <!-- Right Section -->
+            <div class="header-right">
+                <!-- Language/Currency -->
+                <div class="lang-currency">
+                    <span class="flag-icon">🇺🇸</span>
+                    <span>EN</span>
+                    <i class="fas fa-angle-down" style="font-size: 12px;"></i>
+                </div>
+
+                <!-- Sign In -->
+                <a href="#" class="sign-in">
+                    <i class="fas fa-user-circle" style="font-size: 24px;"></i>
+                    <div class="sign-in-text">
+                        Hello, sign in<br>
+                        <strong>Account & Lists</strong>
+                    </div>
+                </a>
+
+                <!-- Returns & Orders -->
+                <a href="#" class="returns">
+                    <i class="fas fa-undo" style="font-size: 20px;"></i>
+                    <div class="returns-text">
+                        Returns<br>
+                        <strong>& Orders</strong>
+                    </div>
+                </a>
+
+                <!-- Cart -->
+                <a href="#" class="cart">
+                    <i class="fas fa-shopping-cart cart-icon"></i>
+                    <span class="cart-count">0</span>
+                    <div class="cart-text">Cart</div>
+                </a>
+            </div>
+        </div>
+
+        <!-- Navigation Bar -->
+        <nav>
+            <!-- Menu Button with Icon -->
+            <button class="menu-btn">
+                <i class="fas fa-bars menu-icon"></i>
+                All
+            </button>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="#today-deals">Today's Deals</a></li>
+                <li><a href="#prime-video">Prime Video</a></li>
+                <li><a href="#registry">Registry</a></li>
+                <li><a href="#gift-cards">Gift Cards</a></li>
+                <li><a href="#customer-service">Customer Service</a></li>
+                <li><a href="#sell">Sell</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <!-- Left Content -->
+        <div class="hero-left">
+            <div class="hero-subtitle">Holiday deals</div>
+            <h1 class="hero-title">Fashionable gifts<br>for style setters</h1>
+            <button class="hero-button">Shop Now</button>
+        </div>
+
+        <!-- Right Products Image -->
+        <div class="hero-right">
+            <svg width="100%" height="100%" viewBox="0 0 800 400" style="position: absolute; right: 0;">
+                <!-- Background pattern -->
+                <defs>
+                    <pattern id="dotPattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+                        <circle cx="20" cy="20" r="3" fill="rgba(255,255,255,0.1)"/>
+                    </pattern>
+                </defs>
+                <rect width="800" height="400" fill="url(#dotPattern)"/>
+
+                <!-- Radio/Speaker (Left) -->
+                <g transform="translate(80, 80)">
+                    <!-- Red box -->
+                    <rect x="0" y="0" width="100" height="120" fill="#c41e3a" rx="8"/>
+                    <!-- Speaker grill -->
+                    <circle cx="50" cy="60" r="35" fill="#8b3a2e"/>
+                    <circle cx="50" cy="60" r="30" fill="#a0503a"/>
+                    <line x1="30" y1="60" x2="70" y2="60" stroke="#6b2a22" stroke-width="2"/>
+                    <line x1="50" y1="40" x2="50" y2="80" stroke="#6b2a22" stroke-width="2"/>
+                </g>
+
+                <!-- Watch (Top Center) -->
+                <g transform="translate(350, 50)">
+                    <circle cx="0" cy="0" r="30" fill="#4a90e2"/>
+                    <rect x="-25" y="-8" width="50" height="16" fill="#4a90e2"/>
+                    <circle cx="0" cy="0" r="22" fill="#6ba3f5"/>
+                    <text x="-10" y="5" font-size="12" fill="white" font-weight="bold">12:50</text>
+                </g>
+
+                <!-- Baubles (Top Right) -->
+                <g transform="translate(680, 60)">
+                    <circle cx="0" cy="0" r="25" fill="#d4af37" opacity="0.9"/>
+                    <circle cx="-40" cy="-10" r="20" fill="#2d2d2d"/>
+                </g>
+
+                <!-- Red Jacket (Center) -->
+                <g transform="translate(380, 120)">
+                    <!-- Jacket body -->
+                    <path d="M 0 0 L -35 20 L -30 100 L 30 100 L 35 20 Z" fill="#c41e3a"/>
+                    <!-- Zipper -->
+                    <line x1="0" y1="0" x2="0" y2="100" stroke="#ffab00" stroke-width="3"/>
+                    <!-- Collar -->
+                    <path d="M -10 0 Q 0 -15 10 0" fill="#a01830"/>
+                </g>
+
+                <!-- Camo Bag (Center-Left) -->
+                <g transform="translate(280, 200)">
+                    <rect x="-40" y="0" width="80" height="60" fill="#6b5344" rx="5"/>
+                    <polygon points="-30,10 -20,15 -15,8 -5,18 0,8 5,16 15,5 25,12 30,8" fill="#8b7355"/>
+                    <!-- Straps -->
+                    <line x1="-35" y1="0" x2="-35" y2="-20" stroke="#5a4a3a" stroke-width="4"/>
+                    <line x1="35" y1="0" x2="35" y2="-20" stroke="#5a4a3a" stroke-width="4"/>
+                </g>
+
+                <!-- Yellow Boots (Right) -->
+                <g transform="translate(650, 150)">
+                    <!-- Boot 1 -->
+                    <path d="M -20 0 L -25 60 L -10 70 L -5 10 Z" fill="#f4a81b"/>
+                    <path d="M -25 60 L -18 75 L -8 70 Z" fill="#2d2d2d"/>
+                    <!-- Laces -->
+                    <line x1="-15" y1="20" x2="-18" y2="20" stroke="#2d2d2d" stroke-width="2"/>
+                    <line x1="-15" y1="35" x2="-18" y2="35" stroke="#2d2d2d" stroke-width="2"/>
+                    <line x1="-15" y1="50" x2="-18" y2="50" stroke="#2d2d2d" stroke-width="2"/>
+
+                    <!-- Boot 2 -->
+                    <path d="M 20 0 L 25 60 L 10 70 L 5 10 Z" fill="#f4a81b"/>
+                    <path d="M 25 60 L 18 75 L 8 70 Z" fill="#2d2d2d"/>
+                    <!-- Laces -->
+                    <line x1="15" y1="20" x2="18" y2="20" stroke="#2d2d2d" stroke-width="2"/>
+                    <line x1="15" y1="35" x2="18" y2="35" stroke="#2d2d2d" stroke-width="2"/>
+                    <line x1="15" y1="50" x2="18" y2="50" stroke="#2d2d2d" stroke-width="2"/>
+                </g>
+
+                <!-- Gold Bauble (Top Right Corner) -->
+                <g transform="translate(750, 80)">
+                    <circle cx="0" cy="0" r="30" fill="#d4af37" opacity="0.85"/>
+                    <circle cx="8" cy="-8" r="8" fill="#ffd700" opacity="0.6"/>
+                </g>
+            </svg>
+        </div>
+    </section>
+
+    <!-- Deals by Category Section -->
+    <div class="deals-container">
+        <h2 class="deals-title">Shop deals by category</h2>
+        <div class="deals-grid">
+            <div class="deal-card">
+                <div class="deal-image">
+                    <img src="ring-card.png" alt="">
+                </div>
+                <p class="deal-label">Shop All</p>
+            </div>
+            <div class="deal-card">
+                <div class="deal-image">
+                    <img src="dress-child.png" alt="">
+                </div>
+                <p class="deal-label">Outlet Deals</p>
+            </div>
+            <div class="deal-card">
+                <div class="deal-image">
+                    <img src="can-hot.png" alt="">
+                </div>
+                <p class="deal-label">Holiday Clearout</p>
+            </div>
+            <div class="deal-card">
+                <div class="deal-image">
+                    <img src="card img.jpg" alt="">
+                </div>
+                <p class="deal-label">New Year's</p>
+            </div>
+            <div class="deal-card">
+                <div class="deal-image">
+                    <img src="lotion.png" alt="">
+                </div>
+                <p class="deal-label">Health</p>
+            </div>
+            <div class="deal-card">
+                <div class="deal-image">
+                    <img src="download (8).png" alt="">
+                </div>
+                <p class="deal-label">Outdoor Essentials</p>
+            </div>
+            <div class="deal-card">
+                <div class="deal-image">
+                    <img src="ring-card.png" alt="">
+                </div>
+                <p class="deal-label">Home Refresh</p>
+            </div>
+            <div class="deal-card">
+                <div class="deal-image">
+                    <img src="abib.png" alt="">
+                </div>
+                <p class="deal-label">Fashion</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Featured Deals Section -->
+    <div class="featured-deals-container">
+        <h2 class="deals-title">Today's featured deals</h2>
+
+        <div class="deals-wrapper">
+            <div class="deals-grid-featured" id="dealsGrid">
+                <!-- Deal 1 -->
+                <div class="deal-product">
+                    <div class="product-image">
+                        <img src="can-hot.png" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div>
+                            <span class="discount-badge">20% off</span>
+                            <span class="deal-type">Limited time deal</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="current-price">$79<sup>92</sup></span>
+                            <span class="original-price">$99.90</span>
+                        </div>
+                        <div class="product-name">Lodge 6 Quart Enameled Cast Iron Dutch Oven</div>
+                    </div>
+                </div>
+
+                <!-- Deal 2 -->
+                <div class="deal-product">
+                    <div class="product-image">
+                        <img src="dress-child.png" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div>
+                            <span class="discount-badge">29% off</span>
+                            <span class="deal-type">Limited time deal</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="current-price">$23<sup>98</sup></span>
+                            <span class="original-price">$33.99</span>
+                        </div>
+                        <div class="product-name">Bioderma Atoderm Shower Oil Cleansing</div>
+                    </div>
+                </div>
+
+                <!-- Deal 3 -->
+                <div class="deal-product">
+                    <div class="product-image">
+                        <img src="download (8).png" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div>
+                            <span class="discount-badge">40% off</span>
+                            <span class="deal-type">Limited time deal</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="current-price">$29<sup>99</sup></span>
+                            <span class="original-price">$49.99</span>
+                        </div>
+                        <div class="product-name">OtterBox iPhone 17 Pro Commuter Case</div>
+                    </div>
+                </div>
+
+                <!-- Deal 4 -->
+                <div class="deal-product">
+                    <div class="product-image">
+                        <img src="iphone.png" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div>
+                            <span class="discount-badge">35% off</span>
+                            <span class="deal-type">Ends in 17:32:58</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="current-price">$14<sup>95</sup></span>
+                            <span class="original-price">$23.00</span>
+                        </div>
+                        <div class="product-name">Abib Collagen Eye Patch Jericho Rose</div>
+                    </div>
+                </div>
+
+                <!-- Deal 5 -->
+                <div class="deal-product">
+                    <div class="product-image">
+                        <img src="lotion.png" alt="">
+                    </div>
+                    <div class="product-details">
+                        <div>
+                            <span class="discount-badge">30% off</span>
+                            <span class="deal-type">Limited time deal</span>
+                        </div>
+                        <div class="price-section">
+                            <span class="current-price">$47<sup>98</sup></span>
+                            <span class="original-price">$69.00</span>
+                        </div>
+                        <div class="product-name">L'ANGE HAIR Le Volume 2-in-1 Blow Dryer Brush</div>
+                    </div>
+                </div>
+            </div>
+            <button class="next-btn" onclick="scrollDeals()">
+                <i class="fas fa-chevron-right"></i>
+            </button>
+        </div>
+    </div>
+
+    <!-- JavaScript -->
+    <script>
+        // Handle active link in navigation
+        const navLinks = document.querySelectorAll('.nav-links a');
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', function(e) {
+                // Remove active class from all links
+                navLinks.forEach(l => l.classList.remove('active'));
+                // Add active class to clicked link
+                this.classList.add('active');
+            });
+        });
+
+        // Menu button click handler
+        const menuBtn = document.querySelector('.menu-btn');
+        menuBtn.addEventListener('click', function() {
+            alert('Menu opened!');
+        });
+
+        // Set first link as active on load
+        navLinks[0].classList.add('active');
+
+        // Scroll deals function
+        function scrollDeals() {
+            const grid = document.getElementById('dealsGrid');
+            grid.scrollLeft += 250;
+        }
+    </script>
+    <!-- Back to Top Section -->
+<div class="back-to-top-section">
+    <a href="#" class="back-to-top-link">Back to top</a>
+</div>
+
+<!-- Footer Section -->
+ <div class="bottom-footer">
+    <div class="bottom-footer-container">
+        <!-- Logo -->
+        <a href="#" class="bottom-footer-logo">
+            <i class="fab fa-amazon"></i> amazon
+        </a>
+
+        <!-- Language Dropdown -->
+        <div class="dropdown-container">
+            <button class="dropdown-btn" id="langBtn" onclick="toggleDropdown(event, 'langMenu')">
+                <i class="fas fa-globe"></i>
+                <span>English</span>
+                <i class="fas fa-chevron-down arrow"></i>
+            </button>
+            <div class="dropdown-menu" id="langMenu">
+                <div class="dropdown-item" onclick="selectLanguage('English', 'langBtn', 'langMenu')">
+                    <span>🇬🇧</span> English
+                </div>
+                <div class="dropdown-item" onclick="selectLanguage('Español', 'langBtn', 'langMenu')">
+                    <span>🇪🇸</span> Español
+                </div>
+                <div class="dropdown-item" onclick="selectLanguage('Français', 'langBtn', 'langMenu')">
+                    <span>🇫🇷</span> Français
+                </div>
+                <div class="dropdown-item" onclick="selectLanguage('Deutsch', 'langBtn', 'langMenu')">
+                    <span>🇩🇪</span> Deutsch
+                </div>
+                <div class="dropdown-item" onclick="selectLanguage('中文', 'langBtn', 'langMenu')">
+                    <span>🇨🇳</span> 中文
+                </div>
+            </div>
+        </div>
+
+        <!-- Currency Dropdown -->
+        <div class="dropdown-container">
+            <button class="dropdown-btn" id="currBtn" onclick="toggleDropdown(event, 'currMenu')">
+                <span class="currency-symbol">$</span>
+                <span>USD - U.S. Dollar</span>
+                <i class="fas fa-chevron-down arrow"></i>
+            </button>
+            <div class="dropdown-menu" id="currMenu">
+                <div class="dropdown-item" onclick="selectCurrency('$ USD - U.S. Dollar', 'currBtn', 'currMenu')">
+                    <span class="currency-symbol">$</span> USD - U.S. Dollar
+                </div>
+                <div class="dropdown-item" onclick="selectCurrency('€ EUR - Euro', 'currBtn', 'currMenu')">
+                    <span class="currency-symbol">€</span> EUR - Euro
+                </div>
+                <div class="dropdown-item" onclick="selectCurrency('£ GBP - British Pound', 'currBtn', 'currMenu')">
+                    <span class="currency-symbol">£</span> GBP - British Pound
+                </div>
+                <div class="dropdown-item" onclick="selectCurrency('¥ CNY - Chinese Yuan', 'currBtn', 'currMenu')">
+                    <span class="currency-symbol">¥</span> CNY - Chinese Yuan
+                </div>
+                <div class="dropdown-item" onclick="selectCurrency('₹ INR - Indian Rupee', 'currBtn', 'currMenu')">
+                    <span class="currency-symbol">₹</span> INR - Indian Rupee
+                </div>
+            </div>
+        </div>
+
+        <!-- Country Dropdown -->
+        <div class="dropdown-container">
+            <button class="dropdown-btn" id="countryBtn" onclick="toggleDropdown(event, 'countryMenu')">
+                <span class="flag-icon">🇺🇸</span>
+                <span>United States</span>
+                <i class="fas fa-chevron-down arrow"></i>
+            </button>
+            <div class="dropdown-menu" id="countryMenu">
+                <div class="dropdown-item" onclick="selectCountry('🇺🇸 United States', 'countryBtn', 'countryMenu')">
+                    <span class="flag-icon">🇺🇸</span> United States
+                </div>
+                <div class="dropdown-item" onclick="selectCountry('🇬🇧 United Kingdom', 'countryBtn', 'countryMenu')">
+                    <span class="flag-icon">🇬🇧</span> United Kingdom
+                </div>
+                <div class="dropdown-item" onclick="selectCountry('🇨🇦 Canada', 'countryBtn', 'countryMenu')">
+                    <span class="flag-icon">🇨🇦</span> Canada
+                </div>
+                <div class="dropdown-item" onclick="selectCountry('🇮🇳 India', 'countryBtn', 'countryMenu')">
+                    <span class="flag-icon">🇮🇳</span> India
+                </div>
+                <div class="dropdown-item" onclick="selectCountry('🇵🇰 Pakistan', 'countryBtn', 'countryMenu')">
+                    <span class="flag-icon">🇵🇰</span> Pakistan
+                </div>
+                <div class="dropdown-item" onclick="selectCountry('🇦🇺 Australia', 'countryBtn', 'countryMenu')">
+                    <span class="flag-icon">🇦🇺</span> Australia
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script>
+    // Toggle dropdown menu
+    function toggleDropdown(event, menuId) {
+        event.stopPropagation();
+        const menu = document.getElementById(menuId);
+        const btn = event.currentTarget;
+        
+        // Close all other dropdowns
+        document.querySelectorAll('.dropdown-menu').forEach(m => {
+            if (m.id !== menuId) {
+                m.classList.remove('show');
+            }
+        });
+        
+        document.querySelectorAll('.dropdown-btn').forEach(b => {
+            if (b !== btn) {
+                b.setAttribute('data-expanded', 'false');
+            }
+        });
+        
+        // Toggle current dropdown
+        const isOpen = menu.classList.contains('show');
+        if (!isOpen) {
+            menu.classList.add('show');
+            btn.setAttribute('data-expanded', 'true');
+        } else {
+            menu.classList.remove('show');
+            btn.setAttribute('data-expanded', 'false');
+        }
+    }
+
+    // Select language
+    function selectLanguage(lang, btnId, menuId) {
+        const btn = document.getElementById(btnId);
+        btn.innerHTML = `<i class="fas fa-globe"></i> <span>${lang}</span> <i class="fas fa-chevron-down arrow"></i>`;
+        document.getElementById(menuId).classList.remove('show');
+        btn.setAttribute('data-expanded', 'false');
+    }
+
+    // Select currency
+    function selectCurrency(curr, btnId, menuId) {
+        const btn = document.getElementById(btnId);
+        const symbol = curr.split(' ')[0];
+        const rest = curr.substring(symbol.length + 1);
+        btn.innerHTML = `<span class="currency-symbol">${symbol}</span> <span>${rest}</span> <i class="fas fa-chevron-down arrow"></i>`;
+        document.getElementById(menuId).classList.remove('show');
+        btn.setAttribute('data-expanded', 'false');
+    }
+
+    // Select country
+    function selectCountry(country, btnId, menuId) {
+        const btn = document.getElementById(btnId);
+        const flag = country.split(' ')[0];
+        const name = country.substring(2);
+        btn.innerHTML = `<span class="flag-icon">${flag}</span> <span>${name}</span> <i class="fas fa-chevron-down arrow"></i>`;
+        document.getElementById(menuId).classList.remove('show');
+        btn.setAttribute('data-expanded', 'false');
+    }
+
+    // Close dropdowns when clicking outside
+    document.addEventListener('click', function(event) {
+        const isDropdownBtn = event.target.closest('.dropdown-btn');
+        const isDropdownMenu = event.target.closest('.dropdown-menu');
+        
+        if (!isDropdownBtn && !isDropdownMenu) {
+            document.querySelectorAll('.dropdown-menu').forEach(menu => {
+                menu.classList.remove('show');
+            });
+            document.querySelectorAll('.dropdown-btn').forEach(btn => {
+                btn.setAttribute('data-expanded', 'false');
+            });
+        }
+    });
+</script>
+</body>
+</html> 
